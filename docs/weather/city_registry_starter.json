@@ -1921,6 +1921,38 @@
       "collection_blocker": null
     },
     {
+      "source_id": "src_local_kpnx_weather",
+      "city_id": "phoenix_az",
+      "name": "12News Phoenix Weather (KPNX)",
+      "type": "local_met",
+      "role": "forecast",
+      "platform": "public_broadcast_weather_html",
+      "url": "https://www.12news.com/weather",
+      "coverage_area": [
+        "Phoenix"
+      ],
+      "verified": false,
+      "status": "watch_only",
+      "trust_score": 0,
+      "metrics": {
+        "accuracy": 0,
+        "timeliness": 0,
+        "specificity": 0,
+        "consistency": 0,
+        "resolution_alignment": 0,
+        "hype_penalty": 0,
+        "sample_size": 0
+      },
+      "last_reviewed": "2026-11-29",
+      "collection_status": "dated_predictor_adapter_available",
+      "notes": [
+        "Agent-proposed via source onboarding; public TEGNA page whose tracking tag declares market Phoenix, AZ (header weather city Phoenix, AZ) and whose server-rendered 10-day rows carry weekday plus month/day labels: a third Phoenix forecaster beside KSAZ (FOX 10) and KTVK (Gray Fusion wx-current-conditions-v3 rows). Its low is the TEGNA target-date hourly-point minimum, not a full-day low.",
+        "Collection is independent of trust/selection. Source-specific capture and date/geography checks determine usability; no settlement authority is asserted."
+      ],
+      "collection_adapter": "tegna_public_html_v1",
+      "collection_blocker": null
+    },
+    {
       "source_id": "src_local_kens_weather",
       "city_id": "san_antonio_tx",
       "name": "KENS 5 San Antonio Weather",
