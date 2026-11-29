@@ -17,6 +17,7 @@ from bot.feeds.weather_local import LocalForecastUnavailable
 # These are the source markets' existing city-registry timezones, not
 # provider issue-time claims or an allowlist of observed dates/temperatures.
 _MARKET_ZONES = {'atlanta': 'America/New_York', 'dallas': 'America/Chicago', 'denver': 'America/Denver', 'seattle': 'America/Los_Angeles', 'new orleans': 'America/Chicago',
+                 'louisville': 'America/New_York',
                  'san antonio': 'America/Chicago', 'washington': 'America/New_York',
                  'houston': 'America/Chicago', 'san diego': 'America/Los_Angeles', 'minneapolis': 'America/Chicago',
                  'phoenix': 'America/Phoenix'}
