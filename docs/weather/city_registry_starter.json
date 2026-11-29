@@ -2241,6 +2241,39 @@
       "collection_blocker": null
     },
     {
+      "source_id": "src_local_whas_weather",
+      "city_id": "louisville_ky",
+      "name": "WHAS11 Louisville Weather (WHAS)",
+      "type": "local_met",
+      "role": "forecast",
+      "platform": "public_broadcast_weather_html",
+      "url": "https://www.whas11.com/weather",
+      "coverage_area": [
+        "Louisville"
+      ],
+      "verified": false,
+      "status": "watch_only",
+      "trust_score": 0,
+      "metrics": {
+        "accuracy": 0,
+        "timeliness": 0,
+        "specificity": 0,
+        "consistency": 0,
+        "resolution_alignment": 0,
+        "hype_penalty": 0,
+        "sample_size": 0
+      },
+      "last_reviewed": "2026-11-29",
+      "collection_status": "dated_predictor_adapter_available",
+      "notes": [
+        "Agent-proposed via source onboarding; public TEGNA page whose server-rendered 10-day rows carry weekday plus month/day labels: a second Louisville forecaster beside WDRB (Gray, now served from the combined wdrbwave.com page). Its low is the TEGNA target-date hourly-point minimum, not a full-day low.",
+        "Observed identity: tracking tag data-market reads 'Louisville, TX' while the same page's header weather city reads 'Louisville, KY' and its headline reads 'Louisville, Kentucky' (call letters WHAS, canonical whas11.com). The parser compares the market city name only and binds the registry America/New_York zone; the tag text is kept verbatim.",
+        "Collection is independent of trust/selection. Source-specific capture and date/geography checks determine usability; no settlement authority is asserted."
+      ],
+      "collection_adapter": "tegna_public_html_v1",
+      "collection_blocker": null
+    },
+    {
       "source_id": "src_local_wsmv_weather",
       "city_id": "nashville_tn",
       "name": "WSMV 4 Nashville Weather",
