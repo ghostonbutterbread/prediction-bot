@@ -1729,6 +1729,38 @@
       "collection_capability": "dated_high_and_prior_night_low_predictors"
     },
     {
+      "source_id": "src_local_wwl_weather",
+      "city_id": "new_orleans_la",
+      "name": "WWL-TV New Orleans Weather (WWL)",
+      "type": "local_met",
+      "role": "forecast",
+      "platform": "public_broadcast_weather_html",
+      "url": "https://www.wwltv.com/weather",
+      "coverage_area": [
+        "New Orleans"
+      ],
+      "verified": false,
+      "status": "watch_only",
+      "trust_score": 0,
+      "metrics": {
+        "accuracy": 0,
+        "timeliness": 0,
+        "specificity": 0,
+        "consistency": 0,
+        "resolution_alignment": 0,
+        "hype_penalty": 0,
+        "sample_size": 0
+      },
+      "last_reviewed": "2026-11-28",
+      "collection_status": "dated_predictor_adapter_available",
+      "notes": [
+        "Agent-proposed via source onboarding; public TEGNA page whose tracking tag declares market New Orleans, LA and whose server-rendered 10-day rows carry weekday plus month/day labels: a second New Orleans forecaster beside WVUE (FOX 8). Its low is the TEGNA target-date hourly-point minimum, not a full-day low.",
+        "Collection is independent of trust/selection. Source-specific capture and date/geography checks determine usability; no settlement authority is asserted."
+      ],
+      "collection_adapter": "tegna_public_html_v1",
+      "collection_blocker": null
+    },
+    {
       "source_id": "src_local_wnyw_weather",
       "city_id": "new_york_ny",
       "name": "FOX 5 New York Weather (WNYW)",
